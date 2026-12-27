@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Little Pages | My Digital Diary</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="#" class="logo">♡ little pages</a>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#write">Write</a>
+            <a href="#memories">Memories</a>
+        </div>
+
+        <button id="themeButton" class="theme-button">
+            ☾ Theme
+        </button>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <p class="eyebrow">A LITTLE SPACE JUST FOR YOU</p>
+
+            <h1>Dear Diary,<br>
+                <span>let's begin again.</span>
+            </h1>
+
+            <p class="hero-text">
+                A safe little corner for your thoughts,
+                tiny adventures and unforgettable moments.
+            </p>
+
+            <a href="#write" class="primary-button">
+                Write a memory ✍️
+            </a>
+        </div>
+
+        <div class="hero-decoration">
+            <div class="paper-note">
+                <span>✿</span>
+                <h3>Collect moments,<br>not things.</h3>
+                <p>your little reminder ♡</p>
+            </div>
+            <span class="decoration-star">✧</span>
+            <span class="decoration-flower">🌷</span>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="write-section" id="write">
+
+            <div class="section-heading">
+                <p class="eyebrow">YOUR STORY STARTS HERE</p>
+                <h2>Write a little something ✨</h2>
+                <p>Some days deserve to be remembered.</p>
+            </div>
+
+            <div class="editor-card">
+
+                <div class="editor-top">
+                    <span>✿ A new diary page</span>
+                    <span id="todayDate"></span>
+                </div>
+
+                <label for="entryTitle">Give your memory a title</label>
+                <input
+                    type="text"
+                    id="entryTitle"
+                    placeholder="e.g. A lovely Sunday..."
+                >
+
+                <label for="entryDate">Date</label>
+                <input type="date" id="entryDate">
+
+                <label for="entryMood">How did today feel?</label>
+
+                <select id="entryMood">
+                    <option value="😊 Happy">😊 Happy</option>
+                    <option value="🥰 Loved">🥰 Loved</option>
+                    <option value="😌 Peaceful">😌 Peaceful</option>
+                    <option value="🤩 Excited">🤩 Excited</option>
+                    <option value="😢 Sad">😢 Sad</option>
+                    <option value="😰 Anxious">😰 Anxious</option>
+                    <option value="🌧️ Tired">🌧️ Tired</option>
+                </select>
+
+                <label for="entryText">Your thoughts</label>
+
+                <textarea
+                    id="entryText"
+                    placeholder="Dear diary, today was..."
+                ></textarea>
+
+                <button id="saveButton" class="primary-button">
+                    Save this memory ♡
+                </button>
+
+                <p id="formMessage" aria-live="polite"></p>
+
+            </div>
+        </section>
+
+        <section class="memories-section" id="memories">
+
+            <div class="section-heading">
+                <p class="eyebrow">LITTLE PIECES OF YOUR LIFE</p>
+                <h2>Your memory collection 📚</h2>
+                <p>Every page holds a piece of your story.</p>
+            </div>
+
+            <div class="memory-tools">
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Search your memories..."
+                >
+
+                <select id="filterMood">
+                    <option value="all">All moods</option>
+                    <option value="😊 Happy">Happy</option>
+                    <option value="🥰 Loved">Loved</option>
+                    <option value="😌 Peaceful">Peaceful</option>
+                    <option value="🤩 Excited">Excited</option>
+                    <option value="😢 Sad">Sad</option>
+                    <option value="😰 Anxious">Anxious</option>
+                    <option value="🌧️ Tired">Tired</option>
+                </select>
+            </div>
+
+            <div id="memoryCount" class="memory-count"></div>
+
+            <div id="memoryList" class="memory-grid"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Made with ♡ and a thousand little memories.</p>
+        <p>Little Pages — your story, your space.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
